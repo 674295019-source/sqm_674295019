@@ -22,8 +22,8 @@ Assignment01/   งาน Assignment A1 (สร้างเมื่อได้
 
 ## Lab 2
 
-- `lab02/Lab02_674295019_อภิรักษ์-แม่คอง.pdf` - PDF ฉบับปรับปรุงจากเอกสาร Google Docs
-- `lab02/qa_checklist.md` - QA Checklist สำหรับหน้า Contact Us ตามรายงาน Lab 2
+- `lab02/Lab02_674295019_อภิรักษ์-แม่คอง.pdf` - PDF รายงานพร้อมภาคผนวกผลตรวจ QA จริง วันที่ 2 ธันวาคม 2569
+- `lab02/qa_checklist.md` - QA Checklist ผลตรวจจริงล่าสุด วันที่ 2 ธันวาคม 2569 ครอบคลุมหน้า Contact Us และแบบร้องทุกข์
 - `lab02/git_log.png` - ภาพหลักฐาน commit ของ Lab 2
 
 ## หลักฐาน Git

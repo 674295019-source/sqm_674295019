@@ -11,7 +11,7 @@ repository นี้ใช้เก็บงานรายวิชา **466333
 ```text
 materials/      เอกสารและ handout ของรายวิชา
 Lab01/          งาน Lab 1: กรณีศึกษา CrowdStrike
-Lab02/          งาน Lab 2 (สร้างเมื่อได้รับมอบหมาย)
+lab02/          งาน Lab 2: QA Checklist สำหรับหน้า Contact Us
 Assignment01/   งาน Assignment A1 (สร้างเมื่อได้รับมอบหมาย)
 ```
 
@@ -19,6 +19,10 @@ Assignment01/   งาน Assignment A1 (สร้างเมื่อได้
 
 - `Lab01/Lab01_674295019_อภิรักษ์-แม่คอง.pdf` - รายงาน PDF สำหรับส่ง
 - `Lab01/Lab01_CrowdStrike_Draft.md` - ร่างเนื้อหาและแหล่งอ้างอิงที่แก้ไขต่อได้
+
+## Lab 2
+
+- `lab02/qa_checklist.md` - QA Checklist สำหรับหน้า Contact Us ตามรายงาน Lab 2
 
 ## หลักฐาน Git
 
